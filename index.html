@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paltar Mağazası</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+<header>
+    <h1>Paltar Mağazası</h1>
+    <div class="cart">
+        🛒 Səbət: <span id="cart-count">0</span>
+    </div>
+</header>
+
+<div class="container text-center">
+  <div class="row row-cols-2 row-cols-lg-5 g-2 g-lg-3">
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+    <div class="col">
+      <div class="p-3">Row column</div>
+    </div>
+  </div>
+</div>
+<input type="checkbox" class="btn-check" id="btn-check" autocomplete="off">
+<label class="btn btn-primary" for="btn-check">Single toggle</label>
+
+<input type="checkbox" class="btn-check" id="btn-check-2" checked autocomplete="off">
+<label class="btn btn-primary" for="btn-check-2">Checked</label>
+
+<input type="checkbox" class="btn-check" id="btn-check-3" autocomplete="off" disabled>
+<label class="btn btn-primary" for="btn-check-3">Disabled</label>
+<div class="container">
+
+    <div class="product">
+        <img src="koynek/a4015529474fad38889d249ca9a3943a.jpg">
+        <h3>Köynək</h3>
+        <p>25 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+
+    <div class="product">
+        <img src="salvar/b363087b66194081647af650e467f19d.jpg">
+        <h3>Şalvar</h3>
+        <p>40 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+
+    <div class="product">
+        <img src="donlar/94556c463875d9d429bb1c0a997c4ebe.jpg">
+        <h3>Paltar</h3>
+        <p>60 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+    <div class="product">
+        <img src="koynek/38e611c51aabadd8af1f4a6de797a5c3.jpg">
+        <h3>Köynək</h3>
+        <p>35 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+
+    <div class="product">
+        <img src="salvar/8c95964a21dab2cf84a1e8c6959122a7.webp">
+        <h3>Şalvar</h3>
+        <p>45 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+
+    <div class="product">
+        <img src="donlar/125430906f8f7b5139bbdf40fc83c58c.jpg">
+        <h3>Paltar</h3>
+        <p>167 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+    <div class="product">
+        <img src="koynek/40903c65b535d32202f693a143cab9c9.jpg">
+        <h3>Köynək</h3>
+        <p>55 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+
+    <div class="product">
+        <img src="salvar/0feaf3e85f6551ae6285375a9bfce71c.jpg">
+        <h3>Şalvar</h3>
+        <p>40 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+
+    <div class="product">
+        <img src="donlar/f9b54ec170694fbacd5902ad99424256.jpg">
+        <h3>Paltar</h3>
+        <p>260 AZN</p>
+        <button onclick="addToCart()">Səbətə əlavə et</button>
+    </div>
+    
+
+</div>
+
+<footer>
+    © 2026 Paltar Mağazası
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
